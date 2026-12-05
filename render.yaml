@@ -7,8 +7,8 @@ services:
     dockerfilePath: Dockerfile
     envVars:
       - key: SPRING_DATASOURCE_URL
-        value: jdbc:postgresql://dpg-db6fbjrrjlhs738a7g30-a.singapore-postgres.render.com:5432/lms_postgres_db_be7g?sslmode=require
+        value: jdbc:postgresql://dpg-dca1kc5g1s2s73a99mn0-a.singapore-postgres.render.com:5432/dblms_pi9s?sslmode=require
       - key: SPRING_DATASOURCE_USERNAME
-        value: lms_postgres_db_be7g_user
+        value: dblms_pi9s_user
       - key: SPRING_DATASOURCE_PASSWORD
-        value: xkJXZIPzAF98aGwgRFclMtpHYn4tdXop
+        value: WHkyvYXALqwbohjSdBWSJzYCCyncntgh
